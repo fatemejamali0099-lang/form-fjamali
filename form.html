@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fa_IR" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>فرم ثبت نام</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>فرم ثبت نام</h2>
+        <form method="post">
+
+            <div class="form-group">
+                <label for="firstname">نام</label>
+                <input type="text" name="fname" id="firstname" placeholder="نام خود را وارد کنید">
+            </div>
+            <br>
+
+
+            <div class="form-group">
+                <label for="last-name">نام خانوادگی</label>
+                <input type="text" name="lastname" id="last-name" placeholder=" نام خانوادگی خود را وارد کنید">
+            </div>
+            <br>
+
+            <div class="form-group">
+                <label for="email">ایمیل</label>
+                <input type="email" name="email" id="email" placeholder="ایمیل خود را وارد کنید">
+            </div>
+            <br>
+
+
+            <div class="form-group">
+                <label for="password">رمز عبور</label>
+                <input type="password" name="password" id="password" placeholder="حداقل 8 کاراکتر">
+            </div>
+            <br>
+
+            <div class="form-group">
+                <label for="phone-number">شماره موبایل</label>
+                <input type="tel" name="number" id="phone-number" placeholder="09*********">
+            </div>
+            <br>
+
+            <div class="form-group">
+                <label>جنسیت</label>
+                <div class="radio-group">
+                    <input type="radio" name="gender"><label> زن </label>
+                    <input type="radio" name="gender"><label> مرد </label>
+
+                </div>
+            </div>
+            <br>
+            <div class="form-group">
+                <label for="city">شهر </label>
+                <select name="cityselect" id="city">
+                    <option> انتخاب کنید </option>
+                    <option> تهران</option>
+                    <option> اصفهان </option>
+                    <option> مشهد </option>
+                    <option> شیراز </option>
+                    <option> تبریز </option>
+
+                </select>
+            </div>
+            <br>
+
+            <div class="form-group">
+                <span style="color: black ; font-size: large;">
+                    حفظ و نگهداری از نام کاربری و رمزعبور بر عهده کاربر بوده و هرگونه فعالیت انجام شده با حساب
+                    کاربری به نام وی ثبت میگردد.
+                    اطلاعات کاربری نزد سایت محفوظ بوده و بدون اجازه کاربر در اختیار
+                    اشخاص یا سازمان های ثالث قرار نخواهد گرفت.
+                    . انتشار هرگونه محتوای توهین آمیز غیرقانونی مغایر با اخلاق عمومی یا ناقض حقوق دیگران در سایت ممنوع
+                    است.
+
+                </span>
+
+                <label>
+                    <br>
+                    <input type="checkbox">
+                    <em> قوانین سایت را می پذیرم</em>
+                </label>
+            </div>
+            <br>
+            <button type="submit ">ثبت نام</button>
+
+    </div>
+    </form>
+</body>
+
+</html>

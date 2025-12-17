@@ -1,0 +1,67 @@
+body {
+    background: linear-gradient(#fe05c4, #973881, #e600b8);
+    height: 270vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    direction: rtl;
+
+}
+
+.container {
+
+    background-image: url(./purple2\ .jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    width: 400px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px;
+
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 140px;
+    padding: 80px;
+    border-radius: 8px;
+    border: 1px solid #91a7b9;
+    font-size: 14px;
+}
+
+.radio-group {
+    display: flex;
+    gap: 20px;
+
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #2575fc;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(219, 0, 157);
+}
